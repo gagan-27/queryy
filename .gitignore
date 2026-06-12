@@ -1,5 +1,18 @@
-config.py
+# environment
 .env
+config.py
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# virtual environment
+venv/
+.venv/
+env/
+
+# project specific
 test.py
 amazon.csv
 faiss_index/
