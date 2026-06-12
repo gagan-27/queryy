@@ -2,3 +2,4 @@ config.py
 .env
 test.py
 amazon.csv
+faiss_index/
